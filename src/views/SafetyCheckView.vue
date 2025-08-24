@@ -42,7 +42,7 @@
             >
               <template v-slot:append-inner>
                 <div class="d-flex align-center">
-                  <!-- 添加相机图标按钮用于上传图片 -->
+                  <!-- camera icon button for uploading image -->
                   <v-btn
                     v-if="!selectedFile"
                     icon
@@ -64,7 +64,7 @@
               </template>
             </v-text-field>
 
-            <!-- 检查按钮放在外面，更符合Google搜索的样式 -->
+            <!-- check button outside, more like Google search style -->
             <v-btn
               color="primary"
               class="check-btn ml-2"
